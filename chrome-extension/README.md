@@ -81,4 +81,4 @@ fonts/               Space Grotesk (licence OFL incluse)
 
 - Police **Space Grotesk** © The Space Grotesk Project Authors, licence SIL OFL 1.1 (voir `fonts/LICENSE-SpaceGrotesk-OFL.txt`).
 - Flux **OpenPhish** : usage non commercial uniquement. **PhishTank** : soumis à ses propres conditions.
-- Ajoutez ici la licence de votre extension (par exemple MIT) avant publication.
+
