@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>Confirmer le téléchargement</title><link rel="stylesheet" href="style.css"></head>
+<body class="center">
+<div class="panel">
+  <div class="panel-brand"><img class="mark" src="icons/mark.svg" alt="" width="30" height="30"><span class="wordmark"><span>Sentinel</span><span class="v">Vertex</span></span></div>
+  <div id="gone" hidden><h1>Demande expirée</h1><p class="mut">Ce téléchargement n’est plus en attente. Cette fenêtre va se fermer.</p></div>
+  <div id="main">
+    <h1>Un téléchargement a démarré</h1>
+    <p class="mut">Il est retenu : rien n’est enregistré sur votre ordinateur tant que vous n’avez pas saisi le code ci-dessous.</p>
+    <dl>
+      <dt>Fichier</dt><dd id="file"></dd>
+      <dt>Taille</dt><dd id="size"></dd>
+      <dt>Type</dt><dd id="mime"></dd>
+      <dt>Source</dt><dd id="src"></dd>
+      <dt>Page d’origine</dt><dd id="from"></dd>
+    </dl>
+    <div class="warnbox" id="warn" hidden>Ce type de fichier peut exécuter du code sur votre ordinateur. Ne l’autorisez que si vous en êtes certain.</div>
+    <div class="scan" id="scan" hidden>
+      <div class="scan-title" id="scan-title"></div>
+      <ul class="findings" id="scan-list"></ul>
+    </div>
+    <label class="ack" id="ack" hidden><input type="checkbox" id="ack-box"> Je comprends que ce fichier est probablement dangereux</label>
+    <div class="mut small">Code à recopier</div>
+    <div class="code" id="code" aria-live="polite"></div>
+    <div class="mut small" id="timer"></div>
+    <div class="mut small" id="queue"></div>
+    <input id="inp" type="text" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="····" aria-label="Saisissez le code affiché">
+    <div class="msg" id="msg" role="status"></div>
+    <div class="btns">
+      <button class="primary" id="ok" disabled>Autoriser</button>
+      <button class="danger" id="no">Refuser et supprimer</button>
+    </div>
+  </div>
+</div>
+<script src="confirm.js"></script>
+</body></html>

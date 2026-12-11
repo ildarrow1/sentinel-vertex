@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>Sentinel Vertex</title><link rel="stylesheet" href="style.css"></head>
+<body class="popup">
+<header>
+  <img class="mark" src="icons/mark.svg" alt="" width="28" height="28">
+  <span class="wordmark"><span>Sentinel</span><span class="v">Vertex</span></span>
+  <label class="sw"><input type="checkbox" id="t-enabled" aria-label="Protection active"><span></span></label>
+</header>
+<div class="popup-body">
+  <section id="nosite" hidden><span class="mut">Cette page n’est pas un site web analysable.</span></section>
+  <section id="site">
+    <div class="host" id="host"></div>
+    <span class="badge" id="proto"></span>
+    <div class="nums">
+      <div><b id="n-third">0</b><span class="mut small">domaines tiers</span></div>
+      <div><b id="n-blocked">0</b><span class="mut small">requêtes bloquées</span></div>
+      <div><b id="n-cookies">0</b><span class="mut small">cookies</span></div>
+    </div>
+    <ul id="third"></ul>
+    <div class="rep-title">Réputation du site</div>
+    <ul id="rep" class="rep"><li class="mut">Analyse en cours…</li></ul>
+    <div class="line" style="margin-top:8px"><span>Bloquer pubs et traqueurs sur ce site</span>
+      <label class="sw"><input type="checkbox" id="t-site"><span></span></label></div>
+    <button class="danger" id="del-cookies" style="width:100%;margin-top:6px">Supprimer les cookies de ce site</button>
+  </section>
+  <section>
+    <div class="line"><span>HTTPS obligatoire</span><label class="sw"><input type="checkbox" id="t-http"><span></span></label></div>
+    <div class="line"><span>Blocage pubs et traqueurs</span><label class="sw"><input type="checkbox" id="t-ads"><span></span></label></div>
+    <div class="line"><span>Confirmer les téléchargements</span><label class="sw"><input type="checkbox" id="t-dl"><span></span></label></div>
+  </section>
+  <footer>
+    <span class="mut small sp"><b id="g-ads">0</b> pubs bloquées · <b id="g-http">0</b> HTTP bloqués</span>
+    <button class="primary" id="open">Tableau de bord</button>
+  </footer>
+</div>
+<script type="module" src="popup.js"></script>
+</body></html>

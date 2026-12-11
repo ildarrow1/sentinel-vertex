@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>Page bloquée — Sentinel Vertex</title><link rel="stylesheet" href="style.css"></head>
+<body class="center">
+<div class="panel">
+  <div class="panel-brand"><img class="mark" src="icons/mark.svg" alt="" width="30" height="30"><span class="wordmark"><span>Sentinel</span><span class="v">Vertex</span></span></div>
+  <h1 id="title">Page bloquée</h1>
+  <p id="why" class="mut"></p>
+  <div class="url" id="url"></div>
+  <ul class="findings" id="findings"></ul>
+  <div class="btns">
+    <button class="primary" id="back">Retour</button>
+    <a id="https" hidden><button type="button">Essayer en HTTPS</button></a>
+    <button id="allow" hidden>Autoriser ce domaine et continuer</button>
+  </div>
+  <details class="adv" id="adv" hidden>
+    <summary>Options avancées</summary>
+    <p class="mut small" id="adv-text"></p>
+    <button class="danger" id="cont" type="button">Continuer quand même (cette session seulement)</button>
+  </details>
+  <p class="mut small" id="hint" style="margin-top:14px"></p>
+</div>
+<script src="blocked.js"></script>
+</body></html>
