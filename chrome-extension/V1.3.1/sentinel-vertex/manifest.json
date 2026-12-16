@@ -1,0 +1,72 @@
+{
+  "manifest_version": 3,
+  "name": "Sentinel Vertex",
+  "version": "1.3.0",
+  "description": "Protection en ligne : HTTPS obligatoire, téléchargements confirmés par code, blocage pubs/traqueurs, liens nettoyés, anti-empreinte, anti-hameçonnage et transparence sur les données collectées.",
+  "minimum_chrome_version": "120",
+  "permissions": [
+    "declarativeNetRequest",
+    "webRequest",
+    "downloads",
+    "cookies",
+    "storage",
+    "unlimitedStorage",
+    "alarms",
+    "privacy",
+    "webNavigation",
+    "notifications",
+    "scripting",
+    "contextMenus"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Sentinel Vertex",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "options_ui": {
+    "page": "dashboard.html",
+    "open_in_tab": true
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "blocked.html"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ],
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+V"
+      },
+      "description": "Ouvrir Sentinel Vertex"
+    },
+    "toggle-protection": {
+      "suggested_key": {
+        "default": "Alt+Shift+S"
+      },
+      "description": "Mettre la protection en pause 1 h / la réactiver"
+    }
+  }
+}

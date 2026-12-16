@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Confirmer le téléchargement</title><link rel="stylesheet" href="style.css"></head>
+<body class="center compact">
+<div class="panel">
+  <div id="gone" hidden><h1>Demande expirée</h1><p class="mut">Ce téléchargement n’est plus en attente. Cette fenêtre va se fermer.</p></div>
+  <div id="main">
+    <div class="ch"><img class="mark" src="icons/mark.svg" alt="" width="28" height="28"><h1>Téléchargement retenu</h1></div>
+    <dl>
+      <dt>Fichier</dt><dd id="file"></dd>
+      <dt>Taille</dt><dd id="size"></dd>
+      <dt>Source</dt><dd id="src" class="ell"></dd>
+    </dl>
+    <details class="more"><summary>Plus de détails</summary><dl><dt>Type</dt><dd id="mime"></dd><dt>Page d’origine</dt><dd id="from" class="ell"></dd></dl></details>
+    <div class="warnbox" id="warn" hidden>Ce type de fichier peut exécuter du code sur votre ordinateur. Ne l’autorisez que si vous en êtes certain.</div>
+    <div class="scan" id="scan" hidden>
+      <div class="scan-title" id="scan-title"></div>
+      <ul class="findings" id="scan-list"></ul>
+    </div>
+    <label class="ack" id="ack" hidden><input type="checkbox" id="ack-box"> Je comprends que ce fichier est probablement dangereux</label>
+    <div class="coderow">
+      <div><div class="mut small">Code à recopier</div><div class="code" id="code" aria-live="polite"></div></div>
+      <div class="grow"><div class="mut small">Votre saisie</div><input id="inp" type="text" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="····" aria-label="Saisissez le code affiché"></div>
+    </div>
+    <div class="msg" id="msg" role="status"></div>
+    <div class="bar" aria-hidden="true"><i id="bar"></i></div>
+    <div class="mut small" id="timer"></div>
+    <div class="mut small" id="queue"></div>
+    <div class="btns">
+      <button class="primary grow" id="ok" disabled>Valider</button>
+      <button class="danger" id="no">Refuser et supprimer</button>
+    </div>
+  </div>
+</div>
+<script src="confirm.js"></script>
+</body></html>

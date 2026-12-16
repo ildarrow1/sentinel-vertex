@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sentinel Vertex</title><link rel="stylesheet" href="style.css"></head>
+<body class="popup">
+<header class="pp-head">
+  <img class="mark" src="icons/mark.svg" alt="" width="32" height="32">
+  <span class="wordmark"><span>Sentinel</span><span class="v">Vertex</span></span>
+  <label class="sw" title="Protection générale"><input type="checkbox" id="t-enabled" aria-label="Protection active"><span></span></label>
+  <button class="icon-btn" id="open" title="Ouvrir le tableau de bord" aria-label="Ouvrir le tableau de bord"><i data-icon="sliders"></i></button>
+</header>
+
+<div class="pp-main">
+  <div class="paused-note" id="paused" hidden><i data-icon="pause"></i><span id="paused-t"></span><button class="sm" id="resume">Reprendre</button></div>
+
+  <section id="nosite" hidden>
+    <div class="site-card"><div class="big-ic ok" style="margin:0"><i data-icon="shield" data-size="30"></i></div>
+      <div class="site-info"><div class="host" style="font-size:16px">Page non analysable</div><div class="mut small">Ouvrez un site web (http ou https) pour voir son score de sécurité, ses traqueurs et sa réputation.</div></div></div>
+  </section>
+
+  <section id="site">
+    <div class="site-card" id="card">
+      <div class="ring" id="ring">
+        <svg viewBox="0 0 84 84" width="84" height="84"><circle class="track" cx="42" cy="42" r="36"/><circle class="val" id="arc" cx="42" cy="42" r="36" stroke-dasharray="226.2" stroke-dashoffset="226.2"/></svg>
+        <b><span id="score">…</span><small>sur 100</small></b>
+      </div>
+      <div class="site-info">
+        <div class="grade" id="grade">Analyse en cours</div>
+        <div class="host" id="host"></div>
+        <div class="tags"><span class="badge" id="proto"></span><span class="badge" id="tag2" hidden></span></div>
+      </div>
+    </div>
+    <div class="nums">
+      <div class="num"><b id="n-third">0</b><span>domaines tiers</span></div>
+      <div class="num"><b id="n-blocked">0</b><span>requêtes bloquées</span></div>
+      <div class="num"><b id="n-cookies">0</b><span>cookies</span></div>
+    </div>
+    <div class="pp-sec"><div class="t"><span>Domaines tiers contactés</span></div><ul class="list" id="third"></ul></div>
+    <div class="pp-sec"><div class="t"><span>Analyse du site</span></div><ul class="list rep" id="rep"><li class="mut">Analyse en cours…</li></ul></div>
+    <div class="sitebar">
+      <label class="tile" id="site-tile"><span class="tic"><i data-icon="shield" data-size="16"></i></span><span class="tt">Protection sur ce site<small id="site-base"></small></span><span class="sw sm"><input type="checkbox" id="t-site" aria-label="Protection sur ce site"><span></span></span></label>
+      <button class="danger" id="del-cookies" title="Supprimer les cookies de ce site"><i data-icon="trash" data-size="16"></i>Cookies</button>
+    </div>
+  </section>
+
+  <div class="pp-sec">
+    <div class="t"><span>Protections</span></div>
+    <div class="tiles">
+      <label class="tile"><span class="tic"><i data-icon="lock" data-size="16"></i></span><span class="tt">HTTPS obligatoire</span><span class="sw sm"><input type="checkbox" id="t-http" aria-label="HTTPS obligatoire"><span></span></span></label>
+      <label class="tile"><span class="tic"><i data-icon="ban" data-size="16"></i></span><span class="tt">Pubs et traqueurs</span><span class="sw sm"><input type="checkbox" id="t-ads" aria-label="Blocage pubs et traqueurs"><span></span></span></label>
+      <label class="tile"><span class="tic"><i data-icon="download" data-size="16"></i></span><span class="tt">Téléchargements<small>code de confirmation</small></span><span class="sw sm"><input type="checkbox" id="t-dl" aria-label="Confirmer les téléchargements"><span></span></span></label>
+      <label class="tile"><span class="tic"><i data-icon="fingerprint" data-size="16"></i></span><span class="tt">Anti-empreinte<small>canvas, audio, GPU</small></span><span class="sw sm"><input type="checkbox" id="t-fp" aria-label="Protection anti-empreinte"><span></span></span></label>
+      <label class="tile"><span class="tic"><i data-icon="link" data-size="16"></i></span><span class="tt">Liens propres<small>retire utm, fbclid…</small></span><span class="sw sm"><input type="checkbox" id="t-strip" aria-label="Nettoyer les liens"><span></span></span></label>
+      <label class="tile"><span class="tic"><i data-icon="cookie" data-size="16"></i></span><span class="tt">Cookies tiers<small>bloqués</small></span><span class="sw sm"><input type="checkbox" id="t-3p" aria-label="Bloquer les cookies tiers"><span></span></span></label>
+    </div>
+  </div>
+
+  <div class="pp-sec" id="pause-sec">
+    <div class="t"><span>Mettre en pause</span></div>
+    <div class="pause-row">
+      <button data-min="15"><i data-icon="clock" data-size="15"></i>15 min</button>
+      <button data-min="60"><i data-icon="clock" data-size="15"></i>1 heure</button>
+      <button data-min="1440"><i data-icon="clock" data-size="15"></i>24 heures</button>
+    </div>
+  </div>
+</div>
+
+<footer class="pp-foot">
+  <span class="mut small sp"><b id="g-ads">0</b> pubs bloquées · <b id="g-http">0</b> HTTP · <b id="g-clean">0</b> liens nettoyés</span>
+  <button class="primary" id="open2">Tableau de bord <i data-icon="external" data-size="15"></i></button>
+</footer>
+<script type="module" src="popup.js"></script>
+</body></html>
