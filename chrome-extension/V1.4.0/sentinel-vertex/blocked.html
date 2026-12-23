@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>Page bloquée — Sentinel Vertex</title><link rel="stylesheet" href="style.css"></head>
+<body class="center">
+<main class="panel wide" id="panel">
+  <div class="panel-brand"><img class="mark" src="icons/mark.svg" alt="" width="30" height="30"><span class="wordmark"><span>Sentinel</span><span class="v">Vertex</span></span><span class="sp"></span><span class="badge" id="tag" hidden></span></div>
+  <div class="bk-head">
+    <div class="big-ic" id="bigic"><svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 3v5.2c0 4.6-3.1 8-7.5 9.8-4.4-1.8-7.5-5.2-7.5-9.8V6L12 3zM12 8.5v4M12 15.5v.01"/></svg></div>
+    <div><h1 id="title">Page bloquée</h1><p id="why" class="mut"></p></div>
+  </div>
+  <div class="url" id="url" hidden></div>
+  <ul class="findings" id="findings"></ul>
+  <div id="cmd" hidden><div class="mut small">Commande que le site voulait vous faire exécuter :</div><pre class="cmd" id="code"></pre></div>
+  <div class="advice" id="advice" hidden><strong id="advice-t"></strong><ul id="advice-l"></ul></div>
+  <div class="btns">
+    <button class="primary" id="main" type="button">Retour</button>
+    <button id="real" type="button" hidden></button>
+    <button id="https" type="button" hidden>Essayer en HTTPS</button>
+    <button id="allow" type="button" hidden>Autoriser ce domaine et continuer</button>
+  </div>
+  <details class="adv" id="adv" hidden>
+    <summary>Options avancées</summary>
+    <p class="mut small" id="adv-text"></p>
+    <button class="danger" id="cont" type="button">Continuer quand même</button>
+  </details>
+  <p class="mut small" id="hint"></p>
+</main>
+<script src="blocked.js"></script>
+</body></html>
